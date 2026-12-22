@@ -436,12 +436,12 @@ const EXTRAS = {
 
 // Schedule built into the page. A schedule published from the crew planner replaces it.
 const PUBLISHED = {
-  start:'2026-11-28', lotsPerBlock:4, daysPerBlock:1.5, crews:1,
-  workDays:[1,2,3,4,5,6], daysOff:['2026-12-24','2026-12-25','2026-12-31','2027-01-01'], delays:[],
+  start:'2026-11-28', lotsPerBlock:4, daysPerBlock:1.6, crews:1,
+  workDays:[1,2,3,4,5], daysOff:['2026-12-24','2026-12-25','2026-12-31','2027-01-01'], delays:['2026-12-03','2026-12-07'],
   order:'E F D C A B J I K L N M O P Q R T S H G', target:'24-27',
-  extras:{club:{when:'end',days:1},wall:{when:'date',date:'2027-02-15',days:1}},
+  extras:{club:{when:'end',days:2},wall:{when:'date',date:'2027-02-15',days:6.5}},
   repairs:{12:'Drywall repair',33:'Wood eave falling, re-nail',38:'Drywall repair',47:'Drywall repair',59:'Drywall repair'},
-  repairLead:2, repairExtra:0, moves:{}
+  repairLead:1, repairExtra:0, moves:{}
 };
 
 const WEEK_COLORS = ['#1A9CD7','#6FAE4F','#E2A231','#B15F9B','#3FB3A6','#D2603F','#7F86D8','#BFA63B','#5E87AD','#A5775A','#4FA36E','#C9567A'];
